@@ -1,5 +1,8 @@
 # template-ts-package
 
+[![CI](https://github.com/alliecatowo/template-ts-package/actions/workflows/ci.yml/badge.svg)](https://github.com/alliecatowo/template-ts-package/actions/workflows/ci.yml)
+[![License: MIT](https://img.shields.io/badge/license-MIT-blue)](LICENSE)
+
 TypeScript package template with CI, releases and docs.
 
 ## Install
