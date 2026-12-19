@@ -2,3 +2,9 @@
 allowBuilds:
   esbuild: true
   lefthook: true
+
+# Force patched transitive versions (Dependabot alerts). Drop each entry once
+# the parent package depends on a patched release itself.
+overrides:
+  "vite@>=8.0.0 <8.3.7": ^8.3.7
+  "source-map-js@>=1.0.0 <1.2.2": ^1.2.2
